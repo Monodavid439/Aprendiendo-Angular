@@ -1,0 +1,13 @@
+<h2>Gestor de Tarea</h2>
+
+<input type="text" [(ngModel)]="tarea" placeholder="Escribe tu tarea">
+
+<p>
+  {{ estado === 'pendiente' ? 'Tarea pendiente: ' : 'Tarea completada: ' }}
+  {{ tarea }}
+</p>
+
+<app-hijo 
+  [tarea]="tarea" 
+  (tareaCompletada)="marcarComoCompletada()">
+</app-hijo>
